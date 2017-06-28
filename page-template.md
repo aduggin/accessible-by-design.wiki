@@ -24,3 +24,4 @@ Test page with an accessibility tools
 * [A Minimal HTML Document (HTML5 Edition)](https://www.sitepoint.com/a-minimal-html-document-html5-edition/)
 * [html5-boilerplate: x-ua-compatible](https://github.com/h5bp/html5-boilerplate/blob/master/src/doc/html.md#x-ua-compatible)
 * [Using navigation landmarks](https://accessibility.blog.gov.uk/2016/05/27/using-navigation-landmarks/)
+* [W3C Tutorial: Page Structure Concepts](https://www.w3.org/WAI/tutorials/page-structure/)
