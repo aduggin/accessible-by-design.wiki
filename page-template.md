@@ -21,4 +21,5 @@ Test page with an accessibility tools
 * How to use an automated tool - such as WAVE, Tenon and aXe
 
 ## Resources
+* [html5-boilerplate: x-ua-compatible](https://github.com/h5bp/html5-boilerplate/blob/master/src/doc/html.md#x-ua-compatible)
 * [Using navigation landmarks](https://accessibility.blog.gov.uk/2016/05/27/using-navigation-landmarks/)
