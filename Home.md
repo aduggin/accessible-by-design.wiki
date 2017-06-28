@@ -13,3 +13,7 @@ Welcome to the accessible-by-design wiki!
 * Accessible video
 * An accessible form
 * Preferences
+
+## todo
+* Add browser sync
+* set up travis
