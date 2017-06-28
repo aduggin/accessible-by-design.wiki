@@ -15,5 +15,6 @@ Welcome to the accessible-by-design wiki!
 * Preferences
 
 ## todo
+* set up gulp
 * Add browser sync
 * set up travis
