@@ -6,6 +6,10 @@ Welcome to the accessible-by-design wiki!
 4. Make the website responsive
 5. Use headings correctly
 6. Keyboard focus
-7. Accessible images
-8. Accessible video
-9. An accessible form
+
+* Navigation
+* Skips link
+* Accessible images
+* Accessible video
+* An accessible form
+* Preferences
