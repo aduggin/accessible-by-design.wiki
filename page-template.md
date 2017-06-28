@@ -1,13 +1,16 @@
-HTML5 doc type
+Provide a doctype (HTML5)
 
-Ensure you set the language of the page
+Set the language of the page
 
 Ensure mobile users can pinch and zoom
 
-Ensure the title element describes the page (and is unique)
+Provide a title thats describes the page (and is unique)
  
-Utilise landmark elements
+Use landmark elements
 
-Ensure you page has valid html
+Validate HTML
 
-Test your page with accessibility tools
+Test page with an accessibility tools
+
+## Resources
+* [Using navigation landmarks](https://accessibility.blog.gov.uk/2016/05/27/using-navigation-landmarks/)
