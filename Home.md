@@ -1,7 +1,7 @@
 Welcome to the accessible-by-design wiki!
 
 1. ~~Create an accessible [[page template]]~~
-2. Set up an automated accessibility tool
+2. Add Gulp - [HTML Validator[(https://github.com/watilde/gulp-html), [Tenon](https://www.npmjs.com/package/gulp-tenon-client) and [aXe](https://github.com/felixzapata/gulp-axe-webdriver)
 3. Run automated tool as part of CI
 3. Ensure your typography is accessible
 4. Make the website responsive
