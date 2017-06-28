@@ -27,3 +27,4 @@ Test page with an accessibility tools
 * [W3C Tutorial: Page Structure Concepts](https://www.w3.org/WAI/tutorials/page-structure/)
 * [W3C ARIA Landmarks Example](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/contentinfo.html)
 * [main HTML5 Tag not working in Internet Explorer 9/10/11](https://weblog.west-wind.com/posts/2015/Jan/12/main-HTML5-Tag-not-working-in-Internet-Explorer-91011)
+* [Deque: HTML 5 and ARIA Landmarks](https://dequeuniversity.com/assets/html/jquery-summit/html5/slides/landmarks.html)
