@@ -3,7 +3,7 @@ Welcome to the accessible-by-design wiki!
 ## Thoughts for posts
 
 1. Creating an accessible [[page template]]
-2. Adding [[automated accessibility testing tools]] - [HTML Validator](https://github.com/watilde/gulp-html),[aXe](https://github.com/felixzapata/gulp-axe-webdriver) and [Tenon](https://www.npmjs.com/package/gulp-tenon-client)
+2. Adding [[automated accessibility testing tools]]
 3. Implementing accessible and responsive typography
 5. Using headings correctly
 6. Providing visible keyboard focus
