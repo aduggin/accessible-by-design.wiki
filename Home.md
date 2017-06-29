@@ -15,6 +15,6 @@ Welcome to the accessible-by-design wiki!
 * An accessible form
 * Preferences
 
-## todo
+## Things to do
 * Add browser sync
 * set up travis
