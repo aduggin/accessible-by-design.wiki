@@ -1,8 +1,7 @@
 Welcome to the accessible-by-design wiki!
 
 1. ~~Create an accessible [[page template]]~~
-2. Add Gulp - [HTML Validator](https://github.com/watilde/gulp-html), [Tenon](https://www.npmjs.com/package/gulp-tenon-client) and [aXe](https://github.com/felixzapata/gulp-axe-webdriver)
-3. Set up Travis to run Gulp as part of CI
+2. ~~Add command line accessibility testing with [HTML Validator](https://github.com/watilde/gulp-html),[aXe](https://github.com/felixzapata/gulp-axe-webdriver)~~ and [Tenon](https://www.npmjs.com/package/gulp-tenon-client)
 3. Implement accessible typography
 4. Make the website responsive
 5. Use headings correctly
@@ -16,6 +15,5 @@ Welcome to the accessible-by-design wiki!
 * Preferences
 
 ## todo
-* set up gulp
 * Add browser sync
 * set up travis
